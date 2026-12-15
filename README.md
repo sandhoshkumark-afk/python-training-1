@@ -1,3 +1,3 @@
 # AI Training Week 1
 
-This project contains Python and Matplotlib exercises.
+This project contains Python and Matplotlib charts.
