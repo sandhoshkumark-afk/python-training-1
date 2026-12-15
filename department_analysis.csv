@@ -1,0 +1,5 @@
+department,total_employees,average_salary,maximum_salary,minimum_salary,total_salary
+Finance,1,90000.0,90000,90000,90000
+HR,2,46500.0,48000,45000,93000
+IT,3,67666.66666666667,75000,60000,203000
+Sales,2,41000.0,52000,30000,82000
